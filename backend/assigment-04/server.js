@@ -14,7 +14,7 @@ app.get("/", (req, res) => {
   res.json({
     message: "API Server is running"
   });
-});
+});FSD-WORKSHOP-318/assignment.js
 
 // GET USERS
 app.get("/api/users", (req, res) => {
